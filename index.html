@@ -236,7 +236,7 @@
                                 <tr>
                                     <th class="p-2.5 sm:p-3 text-center w-10 sm:w-12">STT</th>
                                     <th class="p-2.5 sm:p-3">Nhiệm vụ / Hoạt động Dự án & Vận hành</th>
-                                    <th class="p-2.5 sm:p-3">Aus Asia Technologies</th>
+                                    <th class="p-2.5 sm:p-3">Apollo Tech</th>
                                     <th class="p-2.5 sm:p-3">Minh Việt Group</th>
                                 </tr>
                             </thead>
@@ -487,7 +487,7 @@
                             <div>
                                 <h5 class="font-bold text-blue-950 text-xs mb-1.5 pb-1 border-b border-slate-200">Emergency Onsite (Hỗ trợ Onsite Khẩn cấp theo SLA)</h5>
                                 <ul class="list-disc pl-4 space-y-1 text-[11px] text-gray-600">
-                                    <li>Kỹ sư AAT chủ động di chuyển đến site kiểm tra và khắc phục khi có yêu cầu từ IT Minh Việt.</li>
+                                    <li>Kỹ sư Apollo Tech chủ động di chuyển đến site kiểm tra và khắc phục khi có yêu cầu từ IT Minh Việt.</li>
                                     <li>Mỗi ticket Onsite bao gồm 2 tiếng xử lý và khắc phục vấn đề tại hiện trường.</li>
                                     <li>Lập biên bản nghiệm thu và báo cáo kết quả hỗ trợ sau khi hoàn thành cho IT Minh Việt.</li>
                                 </ul>
@@ -602,10 +602,10 @@
             }
         }
 
-        // DỮ LIỆU ĐỊA ĐIỂM MINH VIỆT & VINFAST CARON (1 TRỤ SỞ AUS ASIA TECH DUY NHẤT + 9 SITES)
+        // DỮ LIỆU ĐỊA ĐIỂM MINH VIỆT & VINFAST CARON (VĂN PHÒNG APOLLO TECH + 9 SITES)
         const projectData = {
             hqs: [
-                { name: "Aus Asia Tech - HQ", address: "Trụ sở chính Aus Asia Technologies, TP. HCM", lat: 10.800219670429469, lng: 106.6655323191104 }
+                { name: "Văn phòng Apollo Tech", address: "Văn phòng điều hành Apollo Tech, TP. HCM", lat: 10.814047986976345, lng: 106.69429884066781 }
             ],
             sites: [
                 { stt: 1, name: "Vinfast CarOn An Phú", address: "61a QL1A, An Phú Đông, TP. HCM", pc: 30, cam: 29, wifi: 6, isp: "Viettel + FPT", lat: 10.859707998647083, lng: 106.7135134134926 },
@@ -625,7 +625,7 @@
 
         function initMap() {
             if (!map) {
-                map = L.map('map', { zoomControl: false }).setView([10.800219670429469, 106.6655323191104], 11);
+                map = L.map('map', { zoomControl: false }).setView([10.814047986976345, 106.69429884066781], 11);
                 
                 baseTileLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
                     attribution: '© OpenStreetMap contributors'
@@ -665,7 +665,7 @@
             markers = [];
             closeDispatch();
 
-            // Render HQ duy nhất
+            // Render HQ Apollo Tech
             projectData.hqs.forEach(hq => {
                 const icon = L.divIcon({
                     className: 'hq-marker-icon',
